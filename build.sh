@@ -1,0 +1,6 @@
+cd java
+./gradlew jar
+cd ..
+cd rust
+cargo update -p pumpkin -p pumpkin-api-macros -p pumpkin-data -p pumpkin-protocol -p pumpkin-util
+cargo build
